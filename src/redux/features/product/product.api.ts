@@ -5,10 +5,16 @@ import { Product } from "@/types/product"
 export const productApi = api.injectEndpoints({
   endpoints: (build) => ({
 
-    getProducts: build.query({
+    /* getProducts: build.query({
       query: () => '/products',
       providesTags: ['products'],
-    }),
+    }), */
+
+    getProducts: build.query({
+      query: ({ page = 1, limit = 20, search = "", category = "" }) =>
+        `/products?page=${page}&limit=${limit}&search=${search}&category=${category}`,
+      providesTags: ["products"],
+    }), 
 
     createProduct: build.mutation({
       query: (product: Product) => ({

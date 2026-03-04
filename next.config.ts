@@ -14,6 +14,7 @@ const nextConfig: NextConfig = {
       "www.ryans.com",
       "cdn.dribbble.com",
       "media.gadgetandgear.com",
+      "www.mytheresa.com"
     ],
   },
 };

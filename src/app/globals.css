@@ -1,3 +1,52 @@
 @import "tailwindcss";
 
+@theme {
+  --color-primary-text: #060A26;
+  --color-secondary-text: #4F39F6;
+  --color-third-text: #ADADAD;
+  --color-primary-bg: #F4F2FF;
+  --color-secondary-bg: #4F39F6;
+  --color-third-bg: #EAEAEA;
+  --color-gray-bg: #EDEDED;
+  --color-primary-border: #ADADAD;
+}
 
+ @theme inline {
+  --font-raleway: var(--font-raleway);
+}
+
+@layer base {
+  body {
+    @apply font-raleway m-0 p-0 box-border text-primary-text;
+  }
+  button {
+    @apply cursor-pointer;
+  }
+}
+
+@layer components {
+  .title {
+    @apply text-3xl text-primary-text font-semibold pb-6
+  }
+  .detail-title {
+    @apply text-2xl text-primary-text font-semibold pb-2
+  }
+  .primary-btn {
+    @apply font-raleway text-white text-base font-medium bg-secondary-bg py-1 px-10 rounded-md hover:bg-[#22a6b3]
+  }
+  .secondary-btn {
+    @apply w-full font-raleway bg-third-bg py-2 px-4 rounded-md flex flex-row gap-1 hover:bg-secondary-bg hover:text-white justify-center mx-auto text-secondary-text text-sm font-bold
+  }
+  .third-btn {
+    @apply  font-raleway bg-secondary-bg py-2 px-8 rounded-md flex flex-row gap-1 hover:bg-white border hover:text-secondary-text justify-center text-white text-sm font-bold
+  }
+  .footer-title {
+    @apply text-base font-semibold
+  }
+}
+
+@layer utilities {
+  .container {
+    @apply max-w-360 mx-auto px-3.5 md:px-8 xl:px-35
+  }
+}

@@ -61,21 +61,21 @@ export default function ProductTable() {
                 <td className="px-4 py-3">{index + 1}</td>
                 <td className="px-4 py-3 font-medium text-slate-700">
                   <div className="flex items-center">
-                  <div className="h-10 w-10 shrink-0 overflow-hidden rounded-full">
-                    <Image
-                      src={product.images?.[0] || "/placeholder.png"}
-                      alt={product.name}
-                      width={40}
-                      height={40}
-                      className="h-full w-full object-cover object-center"
-                    />
-                  </div>
-                  <div className="ml-4">
-                    <div className="text-sm font-medium text-slate-600">
-                      {product.name}
+                    <div className="h-10 w-10 shrink-0 overflow-hidden rounded-full">
+                      <Image
+                        src={product.images?.[0] || "/placeholder.png"}
+                        alt={product.name}
+                        width={40}
+                        height={40}
+                        className="h-full w-full object-cover object-center"
+                      />
+                    </div>
+                    <div className="ml-4">
+                      <div className="text-sm font-medium text-slate-600">
+                        {product.name}
+                      </div>
                     </div>
                   </div>
-                </div>
                 </td>
                 <td className="px-4 py-3">{product.category}</td>
                 <td className="px-4 py-3">
